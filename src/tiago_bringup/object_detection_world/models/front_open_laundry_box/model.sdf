@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <model name="front_open_laundry_box">
+    <static>true</static>
+
+    <link name="base">
+      <visual name="bottom_visual">
+        <pose>0 0 0.01 0 0 0</pose>
+        <geometry><box><size>0.30 0.30 0.02</size></box></geometry>
+        <material>
+          <ambient>0.01 0.01 0.01 1</ambient>
+          <diffuse>0.01 0.01 0.01 1</diffuse>
+        </material>
+      </visual>
+      <collision name="bottom_collision">
+        <pose>0 0 0.01 0 0 0</pose>
+        <geometry><box><size>0.30 0.30 0.02</size></box></geometry>
+      </collision>
+
+      <visual name="top_visual">
+        <pose>0 0 0.37 0 0 0</pose>
+        <geometry><box><size>0.30 0.30 0.02</size></box></geometry>
+        <material>
+          <ambient>0.01 0.01 0.01 1</ambient>
+          <diffuse>0.01 0.01 0.01 1</diffuse>
+        </material>
+      </visual>
+      <collision name="top_collision">
+        <pose>0 0 0.37 0 0 0</pose>
+        <geometry><box><size>0.30 0.30 0.02</size></box></geometry>
+      </collision>
+
+      <visual name="back_visual">
+        <pose>0.14 0 0.19 0 0 0</pose>
+        <geometry><box><size>0.02 0.30 0.38</size></box></geometry>
+        <material>
+          <ambient>0.01 0.01 0.01 1</ambient>
+          <diffuse>0.01 0.01 0.01 1</diffuse>
+        </material>
+      </visual>
+      <collision name="back_collision">
+        <pose>0.14 0 0.19 0 0 0</pose>
+        <geometry><box><size>0.02 0.30 0.38</size></box></geometry>
+      </collision>
+
+      <visual name="left_visual">
+        <pose>0 0.14 0.19 0 0 0</pose>
+        <geometry><box><size>0.30 0.02 0.38</size></box></geometry>
+        <material>
+          <ambient>0.01 0.01 0.01 1</ambient>
+          <diffuse>0.01 0.01 0.01 1</diffuse>
+        </material>
+      </visual>
+      <collision name="left_collision">
+        <pose>0 0.14 0.19 0 0 0</pose>
+        <geometry><box><size>0.30 0.02 0.38</size></box></geometry>
+      </collision>
+
+      <visual name="right_visual">
+        <pose>0 -0.14 0.19 0 0 0</pose>
+        <geometry><box><size>0.30 0.02 0.38</size></box></geometry>
+        <material>
+          <ambient>0.01 0.01 0.01 1</ambient>
+          <diffuse>0.01 0.01 0.01 1</diffuse>
+        </material>
+      </visual>
+      <collision name="right_collision">
+        <pose>0 -0.14 0.19 0 0 0</pose>
+        <geometry><box><size>0.30 0.02 0.38</size></box></geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

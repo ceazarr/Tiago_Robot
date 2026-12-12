@@ -31,3 +31,19 @@ CMakeCache.txt
 CMakeFiles/
 Makefile
 cmake_install.cmake
+
+# Catkin build artifacts
+.catkin_tools/
+build/
+devel/
+logs/
+install/
+
+# Offline debian packages
+tiago_packages_full/
+*.deb
+
+# Large Model Weights & Backups (DO NOT PUSH)
+*.pt
+*.onnx
+*.bak
